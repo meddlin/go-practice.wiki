@@ -1,4 +1,4 @@
-# Graphs
+## Graphs
 
 A graph can look like this.
 
